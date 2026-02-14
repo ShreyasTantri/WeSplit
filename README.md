@@ -1,4 +1,4 @@
-# 💸 WeSplit
+# WeSplit
 
 A simple and clean bill-splitting iOS app built using **SwiftUI**.
 
